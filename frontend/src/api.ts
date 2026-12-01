@@ -1,6 +1,9 @@
 import axios from 'axios';
 
-const API_BASE = '/api/v1';
+const RAW_BACKEND_URL = (import.meta.env.VITE_BACKEND_API || '').trim().replace(/\/+$/, '');
+const API_BASE = RAW_BACKEND_URL.endsWith('/api/v1')
+  ? RAW_BACKEND_URL
+  : `${RAW_BACKEND_URL}/api/v1`;
 
 // Attach token automatically
 axios.interceptors.request.use(config => {
