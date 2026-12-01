@@ -50,6 +50,8 @@ The Vite development server proxies requests under `/api` to the backend URL in 
 
 The production build is written to `dist/`. In production, configure your web server to route `/api` requests to the backend; the development proxy is not included in the production build.
 
+For Vercel deployments, keep the project root set to this `frontend` directory. The included `vercel.json` rewrites direct route requests to `index.html`, so React Router routes continue to work when refreshed.
+
 ## Application routes
 
 | Route | Description | Access |
