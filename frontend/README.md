@@ -38,7 +38,7 @@ npm run dev
 
 Open the URL printed by Vite (by default, `http://localhost:5173`).
 
-The Vite development server proxies requests under `/api` to `http://localhost:8000`. Start the backend on that address, or update the proxy target in `vite.config.ts` to match your local backend.
+The Vite development server proxies requests under `/api` to the backend URL in `frontend/.env` (`VITE_API_URL`, defaulting to `http://localhost:8000`). Update this value to match your local backend and restart the Vite server.
 
 ## Available scripts
 
