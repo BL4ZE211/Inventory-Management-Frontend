@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const RAW_BACKEND_URL = (import.meta.env.VITE_BACKEND_API || '').trim().replace(/\/+$/, '');
+const RAW_BACKEND_URL = (import.meta.env.VITE_BACKEND_URL|| '').trim().replace(/\/+$/, '');
 const API_BASE = RAW_BACKEND_URL.endsWith('/api/v1')
   ? RAW_BACKEND_URL
   : `${RAW_BACKEND_URL}/api/v1`;
